@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Book Library</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="nav-left"><span class="nav-logo">📚</span> My Library</div>
+      <ul class="nav-center">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#arrived">Arrived</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#blogs">Blogs</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#like" title="Like">❤️</a>
+        <a href="#shopping" title="Shopping">🛒</a>
+        <a href="#contact" title="Contact">📞</a>
+      </div>
+    </nav>
+
+    <!-- Toolbar with search -->
+    <header class="app-header">
+      <div class="toolbar">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search by title or author..."
+        />
+        <button class="primary">+ Add Book</button>
+      </div>
+    </header>
+    <section id="home" class="section home-section">
+      <div class="home-container">
+        <!-- Left Side -->
+        <div class="home-left">
+          <h1>Welcome to My Book Library</h1>
+          <p>
+            Discover your next favorite book. Browse, borrow, and manage your
+            personal library with ease 📚
+          </p>
+          <button class="shop-btn">Shop Now</button>
+        </div>
+
+        <!-- Right Side -->
+        <div class="home-right">
+          <div class="book-frame">
+            <img src="image/img1 (1).jpg" alt="Book 1" />
+          </div>
+          <div class="book-frame">
+            <img src="image/img1 (2).jpg" alt="Book 2" />
+          </div>
+          <div class="book-frame">
+            <img src="image/img1 (3).jpg" alt="Book 3" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="section">
+      <h2>Featured Books</h2>
+      <div class="book-grid">
+        <!-- Book Card Example -->
+        <div class="book-card">
+          <div class="book-img">
+            <img src="image/img2 (1).jpg" alt="Book 1" />
+            <div class="book-icons">
+              <span class="icon">🔍</span>
+              <span class="icon">❤️</span>
+            </div>
+          </div>
+          <div class="book-info">
+            <p class="book-title">The Two Towers</p>
+            <p class="book-rate">$299</p>
+            <p class="book-rating">⭐⭐⭐⭐☆</p>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Repeat for 8 books -->
+        <div class="book-card">
+          <div class="book-img">
+            <img src="image/img2 (2).jpg" alt="Book 2" />
+            <div class="book-icons">
+              <span class="icon">🔍</span>
+              <span class="icon">❤️</span>
+            </div>
+          </div>
+          <div class="book-info">
+            <p class="book-title">Milk And Honey</p>
+            <p class="book-rate">$250</p>
+            <p class="book-rating">⭐⭐⭐⭐⭐</p>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="book-card">
+          <div class="book-img">
+            <img src="image/img2 (3).jpg" alt="Book 3" />
+            <div class="book-icons">
+              <span class="icon">🔍</span>
+              <span class="icon">❤️</span>
+            </div>
+          </div>
+          <div class="book-info">
+            <p class="book-title">Matt Ridley</p>
+            <p class="book-rate">$399</p>
+            <p class="book-rating">⭐⭐⭐⭐⭐</p>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="book-card">
+          <div class="book-img">
+            <img src="image/img2 (4).jpg" alt="Book 4" />
+            <div class="book-icons">
+              <span class="icon">🔍</span>
+              <span class="icon">❤️</span>
+            </div>
+          </div>
+          <div class="book-info">
+            <p class="book-title">Company Of One</p>
+            <p class="book-rate">$355</p>
+            <p class="book-rating">⭐⭐⭐⭐☆</p>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="book-card">
+          <div class="book-img">
+            <img src="image/img2 (5).jpg" alt="Book 5" />
+            <div class="book-icons">
+              <span class="icon">🔍</span>
+              <span class="icon">❤️</span>
+            </div>
+          </div>
+          <div class="book-info">
+            <p class="book-title">Soul River</p>
+            <p class="book-rate">$499</p>
+            <p class="book-rating">⭐⭐⭐⭐⭐</p>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="book-card">
+          <div class="book-img">
+            <img src="image/img2 (10).jpg" alt="Book 6" />
+            <div class="book-icons">
+              <span class="icon">🔍</span>
+              <span class="icon">❤️</span>
+            </div>
+          </div>
+          <div class="book-info">
+            <p class="book-title">The Picture Of Dorian Gray</p>
+            <p class="book-rate">$480</p>
+            <p class="book-rating">⭐⭐⭐⭐⭐</p>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="book-card">
+          <div class="book-img">
+            <img src="image/img2 (7).jpg" alt="Book 7" />
+            <div class="book-icons">
+              <span class="icon">🔍</span>
+              <span class="icon">❤️</span>
+            </div>
+          </div>
+          <div class="book-info">
+            <p class="book-title">Psychology Of Money</p>
+            <p class="book-rate">$540</p>
+            <p class="book-rating">⭐⭐⭐⭐☆</p>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="book-card">
+          <div class="book-img">
+            <img src="image/img2 (8).jpg" alt="Book 8" />
+            <div class="book-icons">
+              <span class="icon">🔍</span>
+              <span class="icon">❤️</span>
+            </div>
+          </div>
+          <div class="book-info">
+            <p class="book-title">Happy</p>
+            <p class="book-rate">$650</p>
+            <p class="book-rating">⭐⭐⭐⭐⭐</p>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <div class="book-card">
+          <div class="book-img">
+            <img src="image/img2 (9).jpg" alt="Book 9" />
+            <div class="book-icons">
+              <span class="icon">🔍</span>
+              <span class="icon">❤️</span>
+            </div>
+          </div>
+          <div class="book-info">
+            <p class="book-title">Design Patterns</p>
+            <p class="book-rate">$699</p>
+            <p class="book-rating">⭐⭐⭐⭐⭐</p>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <div class="book-card">
+          <div class="book-img">
+            <img src="image/img2 (11).jpg" alt="Book 10" />
+            <div class="book-icons">
+              <span class="icon">🔍</span>
+              <span class="icon">❤️</span>
+            </div>
+          </div>
+          <div class="book-info">
+            <p class="book-title">Narnia</p>
+            <p class="book-rate">$799</p>
+            <p class="book-rating">⭐⭐⭐⭐⭐</p>
+            <button class="cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="arrived" class="arrived-section">
+      <h2>📚 Recently Arrived</h2>
+      <div class="arrived-container">
+        <!-- Book 1 -->
+        <div class="arrived-card">
+          <div class="arrived-img">
+            <img src="image/img3 (1).jpg" alt="Book 1" />
+            <div class="arrived-icons">
+              <span class="arrived-icon">🔍</span>
+              <span class="arrived-icon">❤️</span>
+            </div>
+          </div>
+          <div class="arrived-info">
+            <p class="arrived-title">Zero To One</p>
+            <span class="arrived-rate">$850</span>
+            <p class="arrived-rating">⭐⭐⭐⭐⭐</p>
+            <button class="arrived-btn">Add to Cart</button>
+          </div>
+        </div>
+        <!-- Book 2 -->
+        <div class="arrived-card">
+          <div class="arrived-img">
+            <img src="image/img3 (2).jpg" alt="Book 2" />
+            <div class="arrived-icons">
+              <span class="arrived-icon">🔍</span>
+              <span class="arrived-icon">❤️</span>
+            </div>
+          </div>
+          <div class="arrived-info">
+            <p class="arrived-title">101 Eassy to Change You</p>
+            <span class="arrived-rate">$850</span>
+            <p class="arrived-rating">⭐⭐⭐⭐☆</p>
+            <button class="arrived-btn">Add to Cart</button>
+          </div>
+        </div>
+        <!-- Book 3 -->
+        <div class="arrived-card">
+          <div class="arrived-img">
+            <img src="image/img3 (3).jpg" alt="Book 3" />
+            <div class="arrived-icons">
+              <span class="arrived-icon">🔍</span>
+              <span class="arrived-icon">❤️</span>
+            </div>
+          </div>
+          <div class="arrived-info">
+            <p class="arrived-title">Goal Planner</p>
+            <span class="arrived-rate">$750</span>
+            <p class="arrived-rating">⭐⭐⭐⭐⭐</p>
+            <button class="arrived-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="review-section">
+      <h2>⭐ Book Reviews</h2>
+      <div class="review-container">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <img src="image/img4 (1).jpg" alt="User 1" class="review-img" />
+          <h3 class="review-user">John Doe</h3>
+          <p class="review-rating">⭐⭐⭐⭐⭐</p>
+          <p class="review-text">
+            "Clean Code is a must-read for every developer. It completely
+            changed how I write code!"
+          </p>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <img src="image/img4 (3).jpg" alt="User 2" class="review-img" />
+          <h3 class="review-user">Sarah Lee</h3>
+          <p class="review-rating">⭐⭐⭐⭐☆</p>
+          <p class="review-text">
+            "The Pragmatic Programmer gave me practical tips that I apply daily.
+            Highly recommended."
+          </p>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <img src="image/img4 (2).jpg" alt="User 3" class="review-img" />
+          <h3 class="review-user">Michael Smith</h3>
+          <p class="review-rating">⭐⭐⭐⭐⭐</p>
+          <p class="review-text">
+            "Clean Code completely transformed the way I approach programming.
+            The book doesn’t just teach coding practices".
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="blogs" class="blog-section">
+      <h2>📝 Library Blogs</h2>
+      <div class="blog-container">
+        <!-- Blog 1 -->
+        <div class="blog-card">
+          <img
+            src="https://images.unsplash.com/photo-1512820790803-83ca734da794"
+            alt="Blog 1"
+          />
+          <div class="blog-content">
+            <h3 class="blog-title">Why Reading Every Day Improves Your Life</h3>
+            <p class="blog-date">📅 Aug 25, 2025 | By Admin</p>
+            <p class="blog-text">
+              Reading daily boosts knowledge, reduces stress, and improves
+              focus. Discover why adding just 20 minutes of reading to your
+              routine can change your life.
+            </p>
+            <a href="#" class="blog-btn">Read More →</a>
+          </div>
+        </div>
+
+        <!-- Blog 2 -->
+        <div class="blog-card">
+          <img
+            src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f"
+            alt="Blog 2"
+          />
+          <div class="blog-content">
+            <h3 class="blog-title">Top 10 Must-Read Books for Developers</h3>
+            <p class="blog-date">📅 Aug 20, 2025 | By Librarian</p>
+            <p class="blog-text">
+              From "Clean Code" to "The Pragmatic Programmer," here are 10 books
+              every developer should read at least once in their career.
+            </p>
+            <a href="#" class="blog-btn">Read More →</a>
+          </div>
+        </div>
+
+        <!-- Blog 3 -->
+        <div class="blog-card">
+          <img
+            src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac"
+            alt="Blog 3"
+          />
+          <div class="blog-content">
+            <h3 class="blog-title">How Libraries Are Going Digital</h3>
+            <p class="blog-date">📅 Aug 10, 2025 | By Guest Author</p>
+            <p class="blog-text">
+              Libraries worldwide are embracing technology with eBooks, online
+              catalogs, and digital memberships. Learn how this transformation
+              is shaping the future.
+            </p>
+            <a href="#" class="blog-btn">Read More →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Footer Logo & About -->
+        <div class="footer-about">
+          <h2>📚 MyLibrary</h2>
+          <p>
+            Your trusted place for books, reviews, and knowledge. Explore our
+            collection and stay updated with the latest arrivals.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#arrived">Recently Arrived</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#blogs">Blogs</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+          <p>📍 123 Library Street, Book City</p>
+          <p>📞 +91 98765 43210</p>
+          <p>📧 info@mylibrary.com</p>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+          <a href="#">🌐 Facebook</a>
+          <a href="#">🐦 Twitter</a>
+          <a href="#">📸 Instagram</a>
+          <a href="#">💼 LinkedIn</a>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="footer-bottom">
+        <p>© 2025 MyLibrary. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
